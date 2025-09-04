@@ -1,0 +1,1 @@
+To run this app locally please write : npm run dev
